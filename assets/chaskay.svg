@@ -5,7 +5,7 @@
   fill="none"
   xmlns="http://www.w3.org/2000/svg"
 >
-  <rect width="1024" height="1024" />
+  <rect width="1024" height="1024" fill="currentColor" />
   <path
     d="M493.279 280.846L547.562 112L626.379 351.954H701.987L735.575 456.729H552.554L493.279 280.846Z"
     fill-rule="evenodd"
