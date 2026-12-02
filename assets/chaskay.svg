@@ -1,0 +1,39 @@
+<svg
+  width="1024"
+  height="1024"
+  viewBox="0 0 1024 1024"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <rect width="1024" height="1024" fill="currentColor" />
+  <path
+    d="M493.279 280.846L547.562 112L626.379 351.954H701.987L735.575 456.729H552.554L493.279 280.846Z"
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    fill="#8C55FD"
+  />
+  <path
+    d="M735.575 456.729H912L709.466 604.917L732.433 674.842L646.058 746.758L587.483 565.079L735.575 456.729Z"
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    fill="#8C55FD"
+  />
+  <path
+    d="M646.096 746.867L699.333 912L495.625 761.379L433.933 806.517L346.183 741.633L493.367 633.942L646.092 746.867H646.096Z"
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    fill="#8C55FD"
+  />
+  <path
+    d="M112 351.954H359.846L382.421 280.85H493.279L436.738 456.729H253.704L112.004 351.954H112Z"
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    fill="#8C55FD"
+  />
+  <path
+    d="M346.188 741.633L202.833 846.525L280.392 602.233L220.008 557.583L253.704 456.729L401.583 566.075L346.188 741.633Z"
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    fill="#8C55FD"
+  />
+</svg>
