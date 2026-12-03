@@ -1,8 +1,8 @@
 <h3 align="center">
-	<img src="https://avatars.githubusercontent.com/u/294648668?v=4" width="100" alt="Logo"/><br/>
+	<img src="assets/chaskay.png" width="100" alt="Logo"/><br/>
 	Chaskay for <a href="https://www.warp.dev">Warp</a>
 </h3>
-
+<br/>
 <p align="center">
 	<a href="https://github.com/chaskay/warp/stargazers"><img src="https://img.shields.io/github/stars/chaskay/warp?colorA=272E39&colorB=FFFF99&style=for-the-badge"></a>
 	<a href="https://github.com/chaskay/warp/issues"><img src="https://img.shields.io/github/issues/chaskay/warp?colorA=272E39&colorB=AAD9EB&style=for-the-badge"></a>
