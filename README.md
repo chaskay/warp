@@ -1,24 +1,32 @@
 <h3 align="center">
-	<img src="assets/chaskay.svg" width="100" alt="Logo"/><br/>
+	<img src="https://avatars.githubusercontent.com/u/294648668?v=4" width="100" alt="Logo"/><br/>
 	Chaskay for <a href="https://www.warp.dev">Warp</a>
-</h3><br/>
-<div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/stars/chaskay/warp.svg?variant=secondary&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="GitHub Stars" src="https://www.shieldcn.dev/github/stars/chaskay/warp.svg?variant=secondary&amp;size=sm&amp;mode=light&amp;font=geist"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/open-issues/chaskay/warp.svg?variant=secondary&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Open issues" src="https://www.shieldcn.dev/github/open-issues/chaskay/warp.svg?variant=secondary&amp;size=sm&amp;mode=light&amp;font=geist"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/contributors/chaskay/warp.svg?theme=emerald&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Contributors" src="https://www.shieldcn.dev/github/contributors/chaskay/warp.svg?theme=emerald&amp;size=sm&amp;mode=light&amp;font=geist"></picture>
-</div>
+</h3>
 
-## Usage
+<p align="center">
+	<a href="https://github.com/chaskay/warp/stargazers"><img src="https://img.shields.io/github/stars/chaskay/warp?colorA=272E39&colorB=FFFF99&style=for-the-badge"></a>
+	<a href="https://github.com/chaskay/warp/issues"><img src="https://img.shields.io/github/issues/chaskay/warp?colorA=272E39&colorB=AAD9EB&style=for-the-badge"></a>
+	<a href="https://github.com/chaskay/warp/contributors"><img src="https://img.shields.io/github/contributors/chaskay/warp?colorA=272E39&colorB=99CC99&style=for-the-badge"></a>
+</p>
 
-1. Copy/move the theme(s) of your choice from themes/ to your Warp theme directory.
+<p align="center">
+	<img src="assets/preview.webp"/>
+</p>
+
+## Install
+
+1. Copy or move the theme(s) of your choice from [`themes/`](./themes/) to your [Warp theme directory](https://docs.warp.dev/appearance/custom-themes).
    - `${XDG_DATA_HOME:-$HOME/.local/share}/warp-terminal/themes` on Linux.
    - `%AppData%\warp\Warp\data\themes` on Windows.
+2. Restart Warp to load the new themes.
+3. Open **Settings** > **Themes** and select your theme.
 
-2. Restart Warp to load the new theme(s).
-3. Open Settings > Appearance > Theme and select the theme you would like to use.
+## License
 
-## Licencia
+<p align="center">
+	<a href="https://github.com/chaskay/chaskay/blob/main/LICENSE"><img src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=License&message=MIT&logoColor=d9e0ee&colorA=363a4f&colorB=b7bdf8"/></a>
+</p>
 
-Este proyecto está disponible bajo la licencia MI.
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/license/chaskay/warp.svg?variant=ghost&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="License" src="https://www.shieldcn.dev/github/license/chaskay/warp.svg?variant=ghost&amp;size=sm&amp;mode=light&amp;font=geist"></picture>
+<p align="center">
+	2025 - present <a href="https://github.com/chaskay" target="_blank">Chaskay</a>
+</p>
